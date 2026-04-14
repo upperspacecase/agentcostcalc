@@ -1,0 +1,63 @@
+{
+  "app_name": "agentcostcalc",
+  "summary": "Tap/click calculator that estimates monthly cost AND coding quality across API, local Mac, and GPU VPS setups using live pricing + SWE-bench/Aider benchmark data.",
+  "_fallback": true,
+  "_fallback_kill_stage": 3,
+  "_fallback_kill_reason": "No active-search evidence gathered before build; urgency and willingness-to-pay unverified. User-supplied problem, not scraped from Reddit/HN.",
+  "stage_2": {
+    "customer": "Solo indie devs and small teams (1-5 people) currently spending $50-500/month on Claude Code, Cursor, or Aider, considering whether to self-host OSS coding models on a Mac or rent a GPU VPS.",
+    "where": "r/LocalLLaMA, r/ClaudeAI, r/cursor, Aider Discord, Ollama Discord, HN model-release threads",
+    "pays_for": "Claude Pro/Max, Cursor, OpenRouter, Runpod, Vast.ai, Hetzner"
+  },
+  "stage_3": {
+    "real": "NOT VERIFIED - no corroborating Reddit posts collected",
+    "urgent": "WEAK - reference tool, one-time research task",
+    "valuable": "$50-200/mo savings potential for narrow subset"
+  },
+  "stage_4": {
+    "software": ["artificialanalysis.ai", "OpenRouter pricing page", "LLM-Stats"],
+    "workarounds": ["Google Sheet", "HN comment threads", "Aider Discord questions"],
+    "graveyard": "Most 'LLM cost calculator' GitHub repos are abandoned SPAs; no repeat-use reason"
+  },
+  "stage_5": {
+    "chosen_approach": "Single-page interactive calculator. Three tappable input rows (usage, hardware, region) drive three side-by-side result cards (API, Local Mac, VPS GPU) with live cost and SWE-bench-derived quality score. Model swap via dropdown on each card.",
+    "killed_approaches": [
+      "Benchmark database users can browse — needs existing users to be useful",
+      "CLI tool that profiles real usage — too heavy for a curiosity-driven first visit"
+    ]
+  },
+  "stage_6": {
+    "hypothesis": "We believe solo devs and indie teams spending $50-500/mo on Claude Code / Cursor will use AgentCostCalc because it's the fastest way to see if switching to local Kimi or a VPS-hosted OSS model would actually save money without sacrificing quality, better than spreadsheets and scattered pricing pages. We'll know we're right if 50 unique visitors and 10 email signups from one r/LocalLLaMA post within 48h.",
+    "test_signal": "50 unique visitors + 10 email signups from one r/LocalLLaMA post within 48h"
+  },
+  "stage_7": {
+    "scope": "local build only (no GitHub, no Vercel, no Reddit post)",
+    "data_sources_fetched_on": "2026-04-14",
+    "data_sources": [
+      "platform.claude.com/docs/en/about-claude/pricing",
+      "openai.com/api/pricing",
+      "ai.google.dev/gemini-api/docs/pricing",
+      "api-docs.deepseek.com/quick_start/pricing",
+      "platform.kimi.ai/docs/pricing/chat-k2",
+      "alibabacloud.com/help/en/model-studio/models",
+      "swebench.com",
+      "aider.chat/docs/leaderboards",
+      "runpod.io/pricing",
+      "apple.com/shop/buy-mac",
+      "eia.gov Electric Power Monthly Table 5.6.A"
+    ],
+    "unverified_and_excluded": [
+      "Vast.ai hourly rates (not machine-readable)",
+      "Hetzner GPU monthly pricing (not machine-readable)",
+      "Mac M-series idle/full-load wattage (not Apple-published)",
+      "Apple M5 Max per-RAM-tier configured prices (not extracted within research budget)"
+    ],
+    "audit_score_initial": 7,
+    "audit_score_post_fix": 8,
+    "fixes_applied": [
+      "Rewrote unfalsifiable '$0 local Qwen' H1 → '$6 of electricity'",
+      "Rewrote subhead from UI description to outcome promise with specific numbers",
+      "Added email capture with /api/signup POST route (appends to signups.jsonl)"
+    ]
+  }
+}

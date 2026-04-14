@@ -1,0 +1,5 @@
+Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
+HERO HEADLINE: Your $200 Cursor bill vs. a $0 local Qwen.
+SUBHEAD: Tap your usage, hardware, and region — see live cost and Aider polyglot scores for every setup.
+PRIMARY CTA: Run my numbers
+FOOTER TAGLINE: Live prices, real benchmarks, no signup.

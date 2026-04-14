@@ -1,0 +1,16 @@
+Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
+SCORE: 8/10
+
+TOP 3 FIXES:
+1. **Add a methodology/"how we score quality" link near the quality bars.** The cards show a score like 57.3 with tiny grey "(SWE-bench verified)" text. r/LocalLLaMA readers are benchmark-skeptical — one click to an expandable "How we calculate quality + why Aider vs SWE-bench" blurb converts doubters into believers. Right now the disclaimer paragraph is buried below the email capture.
+2. **Add a "What you actually do next" section below the calculator.** The page proves the savings exist but leaves the reader stranded. A 3-step visual ("1. Install LM Studio, 2. Pull Qwen-Coder-30B, 3. Point Cursor at localhost:1234") turns the tool from "interesting" to "I could do this tonight" — and gives Reddit commenters something to react to. Also creates a natural spot for a repeat CTA.
+3. **Replace the generic `<p>` disclaimer with a named author line + one-line origin story.** E.g. "Built by [name] after his Cursor bill hit $340 in March." For a pre-launch page with no testimonials, founder skin-in-the-game is the only available social proof and it's native to the r/LocalLLaMA tone. Cheap, high-trust, takes one sentence.
+
+GREEN FLAGS:
+- Headline passes all three Dry tests: visualizable ($200 vs $6), falsifiable (specific numbers), uniquely yours (no competitor is making this tradeoff explicit).
+- Subhead is concrete and falsifiable: "$180/mo", "10 seconds", "SWE-bench score", named models (Kimi, Qwen).
+- Benefit-driven CTA: "Email me when a new OSS model beats Claude on SWE-bench" — nobody else can sign this, and it sets crystal-clear expectations ("one email per new top-scoring model. No drip sequence").
+- Interactive calculator IS the proof — show-don't-tell executed correctly.
+- Audience-native vocabulary (Cursor, Claude Code, SWE-bench, Aider, Kimi, Qwen, RunPod) — speaks r/LocalLLaMA's language without pandering.
+- Eyebrow tag "Live prices · real benchmarks · no signup" kills three friction points in six words.
+- Source-linked citations (Anthropic, SWE-bench, EIA, RunPod) with a fetched-on date — rare credibility signal.

@@ -1,0 +1,48 @@
++-----------------------------------------------------------------------------------------+
+|  TARGET: AgentCostCalc - RECOMMENDED DESIGN SYSTEM                                      |
++-----------------------------------------------------------------------------------------+
+|                                                                                          |
+|  PATTERN: Pricing-Focused Landing                                                       |
+|     Conversion: Annual discount 20-30%. Recommend mid-tier (most popular badge). Address objections in FAQ.|
+|     CTA: Each pricing card + Sticky CTA in nav + Bottom                                 |
+|     Sections:                                                                           |
+|       1. 1. Hero (value proposition), 2. Pricing cards (3 tiers), 3. Feature comparison, 4. FAQ, 5. Final CTA|
+|                                                                                          |
+|  STYLE: Vibrant & Block-based                                                           |
+|     Keywords: Bold, energetic, playful, block layout, geometric shapes, high color      |
+|     contrast, duotone, modern, energetic                                                |
+|     Best For: Startups, creative agencies, gaming, social media, youth-focused,         |
+|     entertainment, consumer                                                             |
+|     Performance: ⚡ Good | Accessibility: ◐ Ensure WCAG                                  |
+|                                                                                          |
+|  COLORS:                                                                                |
+|     Primary:    #1E293B                                                                 |
+|     Secondary:  #334155                                                                 |
+|     CTA:        #22C55E                                                                 |
+|     Background: #0F172A                                                                 |
+|     Text:       #F8FAFC                                                                 |
+|     Notes: Code dark + run green                                                        |
+|                                                                                          |
+|  TYPOGRAPHY: Bodoni Moda / Jost                                                         |
+|     Mood: luxury, minimalist, high-end, sophisticated, refined, premium                 |
+|     Best For: Luxury minimalist brands, high-end fashion, premium products              |
+|     Google Fonts: https://fonts.google.com/share?selection.family=Bodoni+Moda:wght@400;500;600;700|Jost:wght@300;400;500;600;700|
+|     CSS Import: @import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght...|
+|                                                                                          |
+|  KEY EFFECTS:                                                                           |
+|     Large sections (48px+ gaps), animated patterns, bold hover (color shift),           |
+|     scroll-snap, large type (32px+), 200-300ms                                          |
+|                                                                                          |
+|  AVOID (Anti-patterns):                                                                 |
+|     Flat design without depth + Text-heavy pages                                        |
+|                                                                                          |
+|  PRE-DELIVERY CHECKLIST:                                                                |
+|     [ ] No emojis as icons (use SVG: Heroicons/Lucide)                                  |
+|     [ ] cursor-pointer on all clickable elements                                        |
+|     [ ] Hover states with smooth transitions (150-300ms)                                |
+|     [ ] Light mode: text contrast 4.5:1 minimum                                         |
+|     [ ] Focus states visible for keyboard nav                                           |
+|     [ ] prefers-reduced-motion respected                                                |
+|     [ ] Responsive: 375px, 768px, 1024px, 1440px                                        |
+|                                                                                          |
++-----------------------------------------------------------------------------------------+

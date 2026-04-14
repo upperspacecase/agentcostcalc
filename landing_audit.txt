@@ -1,0 +1,14 @@
+Warning: no stdin data received in 3s, proceeding without it. If piping from a slow command, redirect stdin explicitly: < /dev/null to skip, or wait longer.
+SCORE: 7/10
+
+TOP 3 FIXES:
+1. **Add an email capture** — the founding hypothesis is 10 signups from r/LocalLLaMA, but there is no capture anywhere on the page. Drop a single inline field under the result cards: "Email me when a new OSS model beats Claude on SWE-bench." Specific benefit, permission-based, triggered after the calculator has already delivered value.
+2. **Fix the "$0 local Qwen" claim in the H1** — it's the sharpest line on the page but a competitor (or skeptic on r/LocalLLaMA) can falsify it: electricity isn't zero, and hardware isn't free. Rewrite to a number you can defend: *"Your $200 Cursor bill vs. $6 of electricity on a Mac you already own."* Still specific, still punchy, now unfalsifiable.
+3. **Rewrite the subhead from label to promise** — "Tap your usage, hardware, and region — see live cost and SWE-bench scores for every setup" describes the UI, not the outcome. Try: *"In 10 seconds, find out if self-hosting Qwen saves you $180/mo without tanking your SWE-bench score."* One promise, specific number, falsifiable by the calculator itself.
+
+GREEN FLAGS:
+- Named competitors (Cursor, Claude Code, ChatGPT) and named product (Qwen) in the hero — passes Dry's "nobody else can sign this" test.
+- Timestamped pricing ("fetched 2026-04-14") plus visible source links in the footer = real falsifiability, not marketing hand-waving.
+- Unusually honest disclosure paragraph (wattages are community averages, token budgets are estimates) — credibility asset for the r/LocalLLaMA audience, who will sniff out BS instantly.
+- "No signup" in the eyebrow removes the single biggest friction for a Reddit-sourced cold visitor.
+- The calculator *is* the proof — no "trust me," the user verifies the claim by using the product. Strongest possible form of Dry's "show, don't tell."
